@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #21043e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgb(200, 148, 217);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.input-area {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+#arama {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.tamamlandi span {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.6;
+}
+
+.btn-ekle, .btn-tamamla, .btn-duzenle, .btn-sil, .btn-temizle, .btn-ara {
+    background-color: #000000;
+    color: rgb(199, 124, 226);
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-temizle {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+}
+
+.yapildi-text {
+    color: white;
+    background-color: #28a745;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+}

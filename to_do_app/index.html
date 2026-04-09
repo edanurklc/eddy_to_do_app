@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> EDDY TO DO LİST </title>
+    <link rel="stylesheet" href="eddy.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1> EDDY TO DO LİST </h1>
+
+       <div class="input-area">
+    <input id="aramainput" placeholder="görev ara :)">
+    <button onclick="arama()" class="btn-ara">ARA</button>
+</div>
+
+        <div class="input-area">
+            <input id="gorevler" placeholder="yeni görev ekle :)">
+            <button onclick="GorevEkle()" class="btn-ekle">EKLE</button>
+        </div>
+
+        <ul id="list">
+            </ul>
+
+        <div class="footer">
+            <button onclick="temizle()" class="btn-temizle">LİSTEYİ TEMİZLE</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
